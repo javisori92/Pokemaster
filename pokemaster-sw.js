@@ -1,4 +1,4 @@
-const CACHE='pokemaster-aventura-v1-dd1355431ee3';
+const CACHE='pokemaster-aventura-v1-e7eef1508c97';
 const scope=new URL(self.registration.scope);
 const files=['./','./pokemaster-180.png','./pokemaster-192.png','./pokemaster-512.png','./pokemaster.webmanifest'].map(x=>new URL(x,scope).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(files.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
