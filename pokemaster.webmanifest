@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "PokéMaster · Ruta del Maestro",
+  "short_name": "PokéMaster",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b2325",
+  "theme_color": "#102f2f",
+  "icons": [
+    {
+      "src": "pokemaster-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pokemaster-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
