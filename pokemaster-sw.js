@@ -1,4 +1,4 @@
-const CACHE='pokemaster-aventura-v1-4e1ec396f680';
+const CACHE='pokemaster-aventura-v1-6b19f87cd3d1';
 const scope=new URL(self.registration.scope);
 const files=['./','./preguntas.html','./pokemaster-180.png','./pokemaster-192.png','./pokemaster-512.png','./pokemaster.webmanifest'].map(x=>new URL(x,scope).href);
 const pages=new Map([[scope.pathname,files[0]],[scope.pathname+'index.html',files[0]],[scope.pathname+'preguntas.html',files[1]]]);
